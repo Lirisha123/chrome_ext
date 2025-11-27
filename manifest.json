@@ -1,0 +1,12 @@
+{
+    "name" : "Tab Title Fetcher",
+    "version" : "1.0",
+    "description" : "shows the current tab title in popup",
+    "manifest_version" : 3,
+    "action":{
+        "default_popup": "popup.html"
+    },
+    "permissions": [
+        "tabs"
+    ]
+}
